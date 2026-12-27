@@ -44,7 +44,7 @@ spec:
           app:
             image:
               repository: norishapp/norish
-              tag: v0.26.1-beta@sha256:fa026262378cf6b0cb855acc4a84ec0e3ca9e8e46531acfaeb49919d0ee7ca3c
+              tag: v0.28.0-beta@sha256:ad4fe4dce32c028353563adcdf1933814bada0596d5cbde7c01bae1466497d8c
             env:
               PORT: &port 8080
               TRUSTED_ORIGINS: https://norish.hayden.moe
