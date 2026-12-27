@@ -29,7 +29,7 @@ spec:
           app:
             image:
               repository: miniflux/miniflux
-              tag: 2.3.5-distroless@sha256:c826edc9c2284a8181e297d22a5ade1482bd9a8a4beabb2b6356bd22ce731310
+              tag: 2.3.7-distroless@sha256:0e0f97ba1f908b026a53a79813971d87e449992b115a375a41e8006b043fc6ed
             env:
               TZ: Europe/London
 
