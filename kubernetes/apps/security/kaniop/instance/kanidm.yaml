@@ -7,7 +7,7 @@ metadata:
 spec:
   domain: sso.hayden.moe
   ldapPortName: ldaps
-  image: kanidm/server:1.12.0
+  image: kanidm/server:1.12.4
   disableUpgradeChecks: true
 
   domainAppearance:
