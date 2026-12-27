@@ -32,7 +32,7 @@ spec:
           install-mods:
             image: &image
               repository: ghcr.io/sp-tushonka/server-csharp
-              tag: 4.1.6@sha256:ac23ccb3d77d828690823a269adbb14817cea18dc4f9529a4d87b3def4fa2f4a
+              tag: 4.1.7@sha256:c8efe6c6042eb297dd7bece18230e8a613adc5b5413bacb43b066864e08f801d
             command:
               - /bin/bash
               - /install-mods.sh
