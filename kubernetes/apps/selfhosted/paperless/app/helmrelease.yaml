@@ -153,7 +153,7 @@ spec:
           tika:
             image:
               repository: apache/tika
-              tag: 3.3.3.0-full@sha256:6ef30abd65df4b6c478907904099d0245bdb0e0686f94fb9bc7493558442bb74
+              tag: 3.4.0.0-full@sha256:33d96e4c936b4bc716e9ca310a2e8d93f609be55571e9f777ae247e85462306f
             securityContext:
               allowPrivilegeEscalation: false
               readOnlyRootFilesystem: false
