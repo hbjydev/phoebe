@@ -25,7 +25,7 @@ spec:
           init-config:
             image: &img
               repository: ghcr.io/home-operations/home-assistant
-              tag: 2026.11.1@sha256:c129b1e4190273254d93d413fe2a083233c9202d84cb08f84dddb01861df432e
+              tag: 2026.12.4@sha256:1888e29a893b578dd3a2dc7ec9a01672f9a5b6cf59adeb4186a50be21b7e3e74
             command:
               - /bin/bash
               - -c
