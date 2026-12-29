@@ -37,7 +37,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/radarr
-              tag: 7.0.2.10888@sha256:69ea515df6e2a3ea1490cfa127ffaaf9597a9db84fffa2fa150a6fae98fe04cb
+              tag: 7.2.0.11156@sha256:fdb20f9fc00c36a098ba237c1d21e296e1234c8754ce07d828be164d19040b45
             env:
               RADARR__APP__INSTANCENAME: Radarr
               RADARR__APP__THEME: dark
