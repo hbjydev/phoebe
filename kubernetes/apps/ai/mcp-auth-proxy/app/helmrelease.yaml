@@ -30,7 +30,7 @@ spec:
           app:
             image:
               repository: ghcr.io/sigbit/mcp-auth-proxy
-              tag: v2.10.2@sha256:f92e0ccd22b2a7585bccedc366a3c872bbfa3500c7fa5e7443b40962bf248e8d
+              tag: v2.12.0@sha256:c1b4464bd8d4aacc3a24110d4c2dcda8fdbb79ab85207f252df3f53d37acc001
             args:
               - http://litellm.ai.svc.cluster.local:4000
             env:
